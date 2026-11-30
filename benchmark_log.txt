@@ -1,0 +1,26 @@
+CUDA Mandelbrot Capstone - Execution Evidence
+==========================================
+
+Resolution: 512x512 | Iterations: 500
+Correctness Check: PASSED (maximum pixel difference: 0)
+CPU Time: 60.376 ms
+GPU Time: 4.659 ms
+Speedup: 12.96x
+
+Resolution: 1024x1024 | Iterations: 500
+Correctness Check: PASSED (maximum pixel difference: 5)
+CPU Time: 233.325 ms
+GPU Time: 10.952 ms
+Speedup: 21.30x
+
+Resolution: 1920x1080 | Iterations: 1000
+Correctness Check: REVIEW REQUIRED (34 differing pixels, maximum difference: 82, mean difference: 0.0005)
+CPU Time: 897.936 ms
+GPU Time: 37.937 ms
+Speedup: 23.67x
+
+Resolution: 3840x2160 | Iterations: 1000
+Correctness Check: REVIEW REQUIRED (156 differing pixels, maximum difference: 82, mean difference: 0.0004)
+CPU Time: 3456.261 ms
+GPU Time: 189.083 ms
+Speedup: 18.28x
